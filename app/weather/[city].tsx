@@ -1,4 +1,4 @@
-import { Link, Stack, useLocalSearchParams } from 'expo-router'
+﻿import { Link, Stack, useLocalSearchParams } from 'expo-router'
 import { useEffect } from 'react'
 import { ActivityIndicator, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native'
 import { useCityWeather } from '../../src/api/useWeather'
@@ -73,7 +73,7 @@ export default function WeatherScreen() {
       style={{ backgroundColor: theme.colors.background }}
       contentContainerStyle={styles.content}
       refreshControl={
-        <RefreshControl refreshing={isRefetching} onRefresh={() => refetch()} tintColor={theme.colors.primary} />
+        <RefreshControl refreshing={isRefetching} onRefresh={() => { refetch() }} tintColor={theme.colors.primary} />
       }
     >
       <Stack.Screen options={{ title: data.city.name }} />
